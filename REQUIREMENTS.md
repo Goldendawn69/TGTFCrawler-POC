@@ -1,6 +1,6 @@
 # Living POC requirements
 
-Status: initial baseline, not a commitment to a complete game. All implementation requirements below are pending. The earlier standalone LevelBlock demo is evidence of an experiment, not verification of code in this repository.
+Status: a working list of ideas to test, not a delivery commitment. The initial Godot prototype is now in this repository, but the acceptance criteria below have not yet been formally verified here. Update this list from discoveries in [LEARNINGS.md](LEARNINGS.md). Requirements for a future real game will be informed by the experiments, not dictated by this list.
 
 Architecture standards are authoritative in [ARCHITECTURE.md](ARCHITECTURE.md).
 
@@ -8,7 +8,7 @@ Architecture standards are authoritative in [ARCHITECTURE.md](ARCHITECTURE.md).
 
 Validate a reusable engine that supports multiple adventures with configurable gameplay and transformation events. First prove the environment and gameplay foundation; story and production assets come later.
 
-Priority: **Initial** = proposed early technical validation; **Later** = subsequent POC candidate, not a scheduled delivery commitment.
+Priority labels are suggestions only: **Initial** = possible early experiment; **Later** = another experiment we may try. Either can be chosen at any time. No deadlines or completion targets.
 
 | ID | Priority | Requirement | Acceptance evidence |
 |---|---|---|---|

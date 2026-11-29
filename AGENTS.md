@@ -1,10 +1,12 @@
 # Instructions for coding agents
 
-These instructions apply throughout TGTFCrawler-POC. Read [ARCHITECTURE.md](ARCHITECTURE.md), [REQUIREMENTS.md](REQUIREMENTS.md) and [DECISIONS.md](DECISIONS.md) before changing code.
+These instructions apply throughout TGTFCrawler-POC. Read [ARCHITECTURE.md](ARCHITECTURE.md), [REQUIREMENTS.md](REQUIREMENTS.md) [DECISIONS.md](DECISIONS.md) and [LEARNINGS.md](LEARNINGS.md) before changing code.
 
 ## Project intent
 
 This is a proof of concept for a modular, data-driven RPG framework using component-based composition and event-driven architecture. Do not turn it into a single hardcoded story. No final story or asset strategy has been selected.
+
+This is a playground, not the production game. Prioritise small experiments that the user can see, play with or learn from. Do not impose a fixed delivery order or expand an experiment into an entire framework unnecessarily. Follow the architectural principles pragmatically; clearly label temporary shortcuts rather than presenting them as production designs. When we learn enough, we may archive this repository and start a separate game.
 
 ## Required implementation practices
 
@@ -26,7 +28,7 @@ This is a proof of concept for a modular, data-driven RPG framework using compon
 3. Make focused changes with clear names; maintain stable references and Godot UID files where relevant.
 4. Add or update automated tests and validation for changed behaviour, including failure cases. Keep test fixtures separate from production content.
 5. Run available tests and, when possible, import and execute the actual Godot project. Report exact results and tool/version details. Never claim an unexecuted test passed.
-6. Update affected requirements, decisions and relevant documentation. In the PR, explain what changed, how to test it, limitations and any assumptions.
+6. Update affected requirements, decisions and relevant documentation. Add a short plain-English entry to LEARNINGS.md when an experiment teaches us something, distinguishing observations from untested ideas. In the PR, explain what changed, how to test it, limitations and any assumptions.
 7. Leave the project playable at each increment where practical. Do not merge your own PR unless explicitly asked.
 
 If a requirement is ambiguous and materially affects design, resolve it before making a large or irreversible change. For small reversible choices, use a documented reasonable default. Avoid implementing unrequested features.

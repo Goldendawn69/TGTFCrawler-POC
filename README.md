@@ -2,6 +2,10 @@
 
 A Godot-based proof of concept for a modular, data-driven RPG framework using component-based composition and event-driven architecture. Exploring grid-based environments, turn-based gameplay, configurable encounters, reusable gameplay components and TG/TF transformation mechanics.
 
+## Our playground
+
+This repository is a disposable test bed, not the production game or a commitment to one. Experiment, play, learn, and write down discoveries in [LEARNINGS.md](LEARNINGS.md). Rough prototypes and changing direction are welcome. No deadlines, fixed feature order or production-quality expectations. Our architecture guides experiments; it must not stop us from trying something fun. When we understand enough, we intend to archive this repository and start a separate real-game project if we choose to proceed, carrying forward useful lessons and selectively reusable code.
+
 ## Purpose
 
 Validate a reusable RPG foundation before committing to a particular story or production game. The initial exploration direction is a first-person, grid-based dungeon crawler inspired by classic RPGs. Transformations are supported as meaningful gameplay and narrative events, rather than merely appearance changes.
@@ -22,10 +26,11 @@ No story, final graphical style, production assets or release commitment has bee
 - [Agent instructions](AGENTS.md): development rules for AI coding agents.
 - [Requirements](REQUIREMENTS.md): living POC requirements and acceptance criteria.
 - [Decisions](DECISIONS.md): architectural decision log.
+- [Learnings](LEARNINGS.md): our simple, non-technical notebook of experiments, discoveries and open questions.
 
 ## Current status
 
-Documentation foundation only. No Godot project or gameplay implementation has been committed yet. The previous standalone LevelBlock experiment informs the next prototype but is not part of this repository.
+The initial editable Godot dungeon prototype has been imported, alongside the architecture documents. It is experimental, not a verified general RPG engine. The editor view has been observed in the user's environment; full runtime and plug-in validation remain to be recorded.
 
 ## Development
 
