@@ -43,3 +43,10 @@ Status: Accepted
 Decision: Use incremental branches and pull requests, with tests and documented verification.  
 Rationale: Keep the POC reviewable, maintainable and playable without accumulating speculative features.  
 Consequences: Distinguish static review from actual Godot execution. No automatic merging or unsupported success claims.
+
+## ADR-007 — Playground first, real game later
+
+Status: Accepted (30 November 2026)  
+Decision: Treat this repository as an experimental test bed. Play, try ideas, and learn without a fixed roadmap or production expectations. Keep architectural principles as guidance, not a reason to postpone useful experiments.  
+Rationale: A playable experiment teaches us more about what we want than a complete speculative framework.  
+Consequences: Capture discoveries in [LEARNINGS.md](LEARNINGS.md) in plain English, update requirements based on evidence, and allow clearly identified temporary shortcuts. Once we understand enough, archive the POC and start a separate real-game project if we decide to proceed. Reuse code selectively, rather than assuming all POC code will become production code.
