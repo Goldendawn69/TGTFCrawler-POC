@@ -1,0 +1,29 @@
+# Godot 4 generated/editor data
+.godot/
+# Legacy Godot import cache
+.import/
+# Generated translations
+*.translation
+# C# / Mono generated files (if used later)
+.mono/
+mono_crash.*.json
+# Local export credentials and environment
+export_credentials.cfg
+.env
+.env.*
+!.env.example
+# Export/build output (conventional root directories)
+/build/
+/builds/
+/exports/
+/dist/
+# Local logs and crash dumps
+*.log
+*.dmp
+# OS/editor clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+# Keep project.godot, .tscn, .tres, .uid, *.import metadata,
+# export_presets.cfg and source assets under version control when applicable.

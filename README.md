@@ -1,2 +1,32 @@
 # TGTFCrawler-POC
+
 A Godot-based proof of concept for a modular, data-driven RPG framework using component-based composition and event-driven architecture. Exploring grid-based environments, turn-based gameplay, configurable encounters, reusable gameplay components and TG/TF transformation mechanics.
+
+## Purpose
+
+Validate a reusable RPG foundation before committing to a particular story or production game. The initial exploration direction is a first-person, grid-based dungeon crawler inspired by classic RPGs. Transformations are supported as meaningful gameplay and narrative events, rather than merely appearance changes.
+
+## Scope
+
+- Editable Godot scenes and reusable components.
+- Grid-based exploration, interactive environments and turn-based combat.
+- Data-driven triggers, conditions, effects and character states.
+- Reusable adventure content, including traps, NPCs, party interactions and transformations.
+- Incremental, playable experiments supported by automated tests.
+
+No story, final graphical style, production assets or release commitment has been established. Assets will be considered separately. Any experimental assets must have documented provenance and appropriate usage rights.
+
+## Project documentation
+
+- [Architecture](ARCHITECTURE.md): authoritative architectural principles and standards.
+- [Agent instructions](AGENTS.md): development rules for AI coding agents.
+- [Requirements](REQUIREMENTS.md): living POC requirements and acceptance criteria.
+- [Decisions](DECISIONS.md): architectural decision log.
+
+## Current status
+
+Documentation foundation only. No Godot project or gameplay implementation has been committed yet. The previous standalone LevelBlock experiment informs the next prototype but is not part of this repository.
+
+## Development
+
+Use small branches and pull requests. Keep each experiment runnable and independently reviewable. Record the Godot version, test results and limitations when implementation begins. Do not assume a successful static check means the project runs in Godot.
