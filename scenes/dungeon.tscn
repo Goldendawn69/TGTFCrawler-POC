@@ -1,0 +1,483 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://scripts/dungeon.gd" id="1"]
+[ext_resource type="Script" path="res://addons/level_block/level_block_node.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/stone_atlas.png" id="3"]
+[ext_resource type="Material" path="res://addons/level_block/default_material.tres" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://scenes/door.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/shrine.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/hud.tscn" id="8"]
+[sub_resource type="Environment" id="VaultEnvironment"]
+background_mode = 1
+background_color = Color(0.06275, 0.06275, 0.09412, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.72157, 0.72157, 0.78431, 1)
+ambient_light_energy = 0.62
+[node name="Dungeon" type="Node3D"]
+script = ExtResource("1")
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("VaultEnvironment")
+[node name="Level" type="Node3D" parent="."]
+
+[node name="Cell_1_1" type="Node3D" parent="Level"]
+position = Vector3(2, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 3
+east_face = -1
+south_face = -1
+west_face = 3
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_2_1" type="Node3D" parent="Level"]
+position = Vector3(4, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 3
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_3_1" type="Node3D" parent="Level"]
+position = Vector3(6, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 3
+east_face = 3
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_5_1" type="Node3D" parent="Level"]
+position = Vector3(10, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = -1
+south_face = -1
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_6_1" type="Node3D" parent="Level"]
+position = Vector3(12, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_7_1" type="Node3D" parent="Level"]
+position = Vector3(14, 0, 2)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = 0
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_1_2" type="Node3D" parent="Level"]
+position = Vector3(2, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = 3
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_2_2" type="Node3D" parent="Level"]
+position = Vector3(4, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = 3
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_3_2" type="Node3D" parent="Level"]
+position = Vector3(6, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 3
+south_face = 3
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_5_2" type="Node3D" parent="Level"]
+position = Vector3(10, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_6_2" type="Node3D" parent="Level"]
+position = Vector3(12, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_7_2" type="Node3D" parent="Level"]
+position = Vector3(14, 0, 4)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_1_3" type="Node3D" parent="Level"]
+position = Vector3(2, 0, 6)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = -1
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_5_3" type="Node3D" parent="Level"]
+position = Vector3(10, 0, 6)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_6_3" type="Node3D" parent="Level"]
+position = Vector3(12, 0, 6)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_7_3" type="Node3D" parent="Level"]
+position = Vector3(14, 0, 6)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_1_4" type="Node3D" parent="Level"]
+position = Vector3(2, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_2_4" type="Node3D" parent="Level"]
+position = Vector3(4, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_3_4" type="Node3D" parent="Level"]
+position = Vector3(6, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_4_4" type="Node3D" parent="Level"]
+position = Vector3(8, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = 0
+east_face = -1
+south_face = 0
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_5_4" type="Node3D" parent="Level"]
+position = Vector3(10, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_6_4" type="Node3D" parent="Level"]
+position = Vector3(12, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_7_4" type="Node3D" parent="Level"]
+position = Vector3(14, 0, 8)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = -1
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_1_5" type="Node3D" parent="Level"]
+position = Vector3(2, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = 0
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_2_5" type="Node3D" parent="Level"]
+position = Vector3(4, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = 0
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_3_5" type="Node3D" parent="Level"]
+position = Vector3(6, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = 0
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_5_5" type="Node3D" parent="Level"]
+position = Vector3(10, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = 0
+west_face = 0
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_6_5" type="Node3D" parent="Level"]
+position = Vector3(12, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = -1
+south_face = 0
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Cell_7_5" type="Node3D" parent="Level"]
+position = Vector3(14, 0, 10)
+script = ExtResource("2")
+material = ExtResource("4")
+texture_size = 128.0
+uv_shrink = 0.5
+generate_collision = false
+north_face = -1
+east_face = 0
+south_face = 0
+west_face = -1
+top_face = 2
+bottom_face = 1
+texture_sheet = ExtResource("3")
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="Light_2_1" type="OmniLight3D" parent="Lighting"]
+position = Vector3(4, 0.7, 2)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_5_1" type="OmniLight3D" parent="Lighting"]
+position = Vector3(10, 0.7, 2)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_1_2" type="OmniLight3D" parent="Lighting"]
+position = Vector3(2, 0.7, 4)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_7_2" type="OmniLight3D" parent="Lighting"]
+position = Vector3(14, 0.7, 4)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_6_3" type="OmniLight3D" parent="Lighting"]
+position = Vector3(12, 0.7, 6)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_2_4" type="OmniLight3D" parent="Lighting"]
+position = Vector3(4, 0.7, 8)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_5_4" type="OmniLight3D" parent="Lighting"]
+position = Vector3(10, 0.7, 8)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_1_5" type="OmniLight3D" parent="Lighting"]
+position = Vector3(2, 0.7, 10)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="Light_7_5" type="OmniLight3D" parent="Lighting"]
+position = Vector3(14, 0.7, 10)
+light_color = Color(1.0, 0.84706, 0.64706, 1)
+light_energy = 0.85
+omni_range = 3.8
+[node name="InteractiveObjects" type="Node3D" parent="."]
+
+[node name="Door" parent="InteractiveObjects" instance=ExtResource("6")]
+position = Vector3(2, 0, 6)
+[node name="Shrine" parent="InteractiveObjects" instance=ExtResource("7")]
+position = Vector3(6, 0, 2)
+[node name="Player" parent="." instance=ExtResource("5")]
+position = Vector3(2, 0, 10)
+[node name="HUD" parent="." instance=ExtResource("8")]
