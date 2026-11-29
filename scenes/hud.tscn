@@ -1,0 +1,122 @@
+[gd_scene format=3]
+[sub_resource type="StyleBoxFlat" id="PanelStyle"]
+bg_color = Color(0.055, 0.055, 0.07, 0.93)
+border_color = Color(0.41961, 0.4, 0.3451, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_left = 6
+corner_radius_bottom_right = 6
+content_margin_left = 14.0
+content_margin_right = 14.0
+content_margin_top = 10.0
+content_margin_bottom = 10.0
+[sub_resource type="SystemFont" id="Mono"]
+font_names = PackedStringArray("Consolas", "DejaVu Sans Mono", "Courier New")
+[node name="HUD" type="CanvasLayer"]
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+[node name="Top" type="PanelContainer" parent="Root"]
+layout_mode = 1
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = 84.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("PanelStyle")
+[node name="Content" type="VBoxContainer" parent="Root/Top"]
+layout_mode = 2
+mouse_filter = 2
+[node name="Title" type="Label" parent="Root/Top/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.91765, 0.84706, 0.67451, 1)
+theme_override_font_sizes/font_size = 20
+text = "THE QUIET VAULT   /   EDITOR SCENE TEST"
+[node name="Compass" type="Label" parent="Root/Top/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82353, 0.83137, 0.84706, 1)
+theme_override_font_sizes/font_size = 15
+text = "Facing N   |   Grid 1,5   |   Steps 0"
+[node name="Map" type="PanelContainer" parent="Root"]
+layout_mode = 1
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 0.0
+offset_left = -232.0
+offset_top = 96.0
+offset_right = -12.0
+offset_bottom = 310.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("PanelStyle")
+[node name="Content" type="VBoxContainer" parent="Root/Map"]
+layout_mode = 2
+mouse_filter = 2
+[node name="Title" type="Label" parent="Root/Map/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.91765, 0.84706, 0.67451, 1)
+theme_override_font_sizes/font_size = 13
+text = "MAP / DISCOVERED"
+[node name="MapText" type="Label" parent="Root/Map/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.83922, 0.85098, 0.82353, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_fonts/font = SubResource("Mono")
+text = "                  \n                  \n                  \n                  \n  .               \n  @ .             \n  #               "
+[node name="Legend" type="Label" parent="Root/Map/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.76863, 0.72549, 0.62353, 1)
+theme_override_font_sizes/font_size = 12
+text = "@ You   + Door   * Shrine"
+[node name="Bottom" type="PanelContainer" parent="Root"]
+layout_mode = 1
+anchor_left = 0.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -126.0
+offset_right = -12.0
+offset_bottom = -12.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("PanelStyle")
+[node name="Content" type="VBoxContainer" parent="Root/Bottom"]
+layout_mode = 2
+mouse_filter = 2
+[node name="Objective" type="Label" parent="Root/Bottom/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.91765, 0.84706, 0.67451, 1)
+theme_override_font_sizes/font_size = 17
+text = "Objective: Find and open the door"
+[node name="Status" type="Label" parent="Root/Bottom/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95294, 0.94118, 0.92157, 1)
+theme_override_font_sizes/font_size = 16
+text = "Find the sealed door, then investigate the shrine."
+[node name="Controls" type="Label" parent="Root/Bottom/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.74118, 0.73333, 0.76863, 1)
+theme_override_font_sizes/font_size = 14
+text = "W/S move   A/D turn   Q/E strafe   Space interact   R restart"

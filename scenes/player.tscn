@@ -1,0 +1,7 @@
+[gd_scene format=3]
+[node name="Player" type="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="."]
+current = true
+fov = 83.0
+near = 0.05
