@@ -32,6 +32,10 @@ No story, final graphical style, production assets or release commitment has bee
 
 The initial editable Godot dungeon prototype has been imported, alongside the architecture documents. It is experimental, not a verified general RPG engine. The editor view has been observed in the user's environment; full runtime and plug-in validation remain to be recorded.
 
+## Playground experiments
+
+- [Experiment 001 — Passage playground](experiments/passages/README.md): nine editable passage examples, with test keys and switches. F5 opens this experiment; the original dungeon remains available at scenes/dungeon.tscn (F6).
+
 ## Development
 
 Use small branches and pull requests. Keep each experiment runnable and independently reviewable. Record the Godot version, test results and limitations when implementation begins. Do not assume a successful static check means the project runs in Godot.

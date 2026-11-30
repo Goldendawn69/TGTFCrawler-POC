@@ -1,0 +1,23 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://experiments/passages/passage.gd" id="1"]
+[sub_resource type="StandardMaterial3D" id="Stone"]
+albedo_color = Color(0.37, 0.36, 0.34, 1)
+roughness = 0.85
+[sub_resource type="BoxMesh" id="Post"]
+size = Vector3(0.18, 2, 0.3)
+[sub_resource type="BoxMesh" id="Top"]
+size = Vector3(1.68, 0.24, 0.3)
+[node name="Arch" type="Node3D"]
+script = ExtResource("1")
+[node name="Left" type="MeshInstance3D" parent="."]
+position = Vector3(-0.91, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Stone")
+[node name="Right" type="MeshInstance3D" parent="."]
+position = Vector3(0.91, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Stone")
+[node name="Top" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.88, 0)
+mesh = SubResource("Top")
+material_override = SubResource("Stone")

@@ -44,6 +44,14 @@ This is an idea, not a feature we've proved yet.
 
 **For the real game:** When we've learnt enough, we'll archive this project and start fresh if we want to. We can take the good ideas and any useful code with us.
 
+## Experiment 001 — Different ways through walls (ready to try)
+
+**What we're trying:** A little corridor with nine rooms. Some have doors, others have secret walls, and some walls let us walk through with the right item.
+
+**What we want to learn:** Can we use the same rules for different-looking passages? Can we make a wall look solid but let someone through? Is opening a door different from unlocking it?
+
+**Still to try:** Play all nine rooms in Godot. We haven't proved these behaviours yet. Random mazes will be a separate experiment.
+
 ## How to add a learning
 
 Add a short dated entry whenever we discover something useful. Use ordinary words, and only a few sentences:
