@@ -1,0 +1,77 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://experiments/passages/passage.gd" id="1"]
+[sub_resource type="StandardMaterial3D" id="Wood"]
+albedo_color = Color(0.37, 0.24, 0.12, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="Metal"]
+albedo_color = Color(0.18, 0.19, 0.22, 1)
+roughness = 0.85
+[sub_resource type="StandardMaterial3D" id="Brass"]
+albedo_color = Color(0.74, 0.55, 0.25, 1)
+roughness = 0.85
+[sub_resource type="BoxMesh" id="Post"]
+size = Vector3(0.12, 2, 0.22)
+[sub_resource type="BoxMesh" id="Lintel"]
+size = Vector3(2, 0.14, 0.22)
+[sub_resource type="BoxMesh" id="Plank"]
+size = Vector3(0.25, 1.84, 0.14)
+[sub_resource type="BoxMesh" id="Band"]
+size = Vector3(1.76, 0.11, 0.2)
+[sub_resource type="BoxMesh" id="Handle"]
+size = Vector3(0.13, 0.15, 0.27)
+[node name="Door" type="Node3D"]
+script = ExtResource("1")
+interaction = "Toggle"
+[node name="Left" type="MeshInstance3D" parent="."]
+position = Vector3(-0.94, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Metal")
+[node name="Right" type="MeshInstance3D" parent="."]
+position = Vector3(0.94, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Metal")
+[node name="Top" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.93, 0)
+mesh = SubResource("Lintel")
+material_override = SubResource("Metal")
+[node name="Panel" type="Node3D" parent="."]
+[node name="Plank0" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.75, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank1" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.5, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank2" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.25, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank3" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank4" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.25, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank5" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.5, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="Plank6" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.75, -0.07, 0)
+mesh = SubResource("Plank")
+material_override = SubResource("Wood")
+[node name="BandTop" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, 0.48, 0)
+mesh = SubResource("Band")
+material_override = SubResource("Metal")
+[node name="BandBottom" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, -0.5, 0)
+mesh = SubResource("Band")
+material_override = SubResource("Metal")
+[node name="Handle" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.58, 0, 0)
+mesh = SubResource("Handle")
+material_override = SubResource("Brass")

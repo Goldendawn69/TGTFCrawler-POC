@@ -1,0 +1,69 @@
+[gd_scene format=3]
+[ext_resource type="Script" path="res://experiments/passages/passage.gd" id="1"]
+[sub_resource type="StandardMaterial3D" id="Iron"]
+albedo_color = Color(0.24, 0.27, 0.31, 1)
+roughness = 0.85
+[sub_resource type="BoxMesh" id="Post"]
+size = Vector3(0.14, 2, 0.22)
+[sub_resource type="BoxMesh" id="Bar"]
+size = Vector3(0.075, 1.9, 0.12)
+[sub_resource type="BoxMesh" id="Cross"]
+size = Vector3(1.82, 0.09, 0.18)
+[node name="Gate" type="Node3D"]
+script = ExtResource("1")
+interaction = "Remote"
+access = "Flag"
+required_id = "gate_switch"
+[node name="Left" type="MeshInstance3D" parent="."]
+position = Vector3(-0.93, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Iron")
+[node name="Right" type="MeshInstance3D" parent="."]
+position = Vector3(0.93, 0, 0)
+mesh = SubResource("Post")
+material_override = SubResource("Iron")
+[node name="Panel" type="Node3D" parent="."]
+[node name="Bar0" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.8, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar1" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.6000000000000001, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar2" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.4, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar3" type="MeshInstance3D" parent="Panel"]
+position = Vector3(-0.19999999999999996, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar4" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar5" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.19999999999999996, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar6" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.40000000000000013, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar7" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.6000000000000001, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Bar8" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0.8, 0, 0)
+mesh = SubResource("Bar")
+material_override = SubResource("Iron")
+[node name="Top" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, 0.75, 0)
+mesh = SubResource("Cross")
+material_override = SubResource("Iron")
+[node name="Bottom" type="MeshInstance3D" parent="Panel"]
+position = Vector3(0, -0.75, 0)
+mesh = SubResource("Cross")
+material_override = SubResource("Iron")
